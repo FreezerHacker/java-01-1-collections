@@ -1,6 +1,9 @@
 package duplicates;
 
 import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 
 public class Main {
     public static void main(String[] args) {
@@ -14,14 +17,21 @@ public class Main {
         months.add( new Month("June") );
         months.add( new Month("July") );
         months.add( new Month("September") );
+        months.add( new Month("September") );
+        months.add( new Month("September") );
         months.add( new Month("October") );
         months.add( new Month("November") );
         months.add( new Month("December") );
+        months.add( new Month("December") );
         months.add(7, new Month("August") );
 
-        System.out.println(months);
+
+        Set<Month> newmonthshashet = new HashSet<>(months);
+        System.out.println(newmonthshashet);
 
     }
+
+
 
 
 }
