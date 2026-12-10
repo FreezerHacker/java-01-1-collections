@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.Iterator;
 
 public class Main {
     public static void main(String[] args) {
@@ -29,9 +30,19 @@ public class Main {
         Set<Month> newmonthshashet = new HashSet<>(months);
         System.out.println(newmonthshashet);
 
+        for (Month month : newmonthshashet) {
+            System.out.println(newmonthshashet);
+        }
+
+
+
+        Iterator<Month> it = newmonthshashet.iterator();
+        while (it.hasNext()) {
+            Month element = it.next();
+            System.out.println(element);
+        }
     }
 
 
+    }
 
-
-}
